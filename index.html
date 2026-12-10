@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explorador del Cosmos</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header class="encabezado">
+    <div>
+      <h1>Explorador del Cosmos</h1>
+      <p>Noticias y descubrimientos sobre estrellas, planetas y el universo</p>
+    </div>
+    <button id="boton-actualizar" type="button">Actualizar noticias</button>
+  </header>
+
+  <main class="principal">
+    <!-- Aqui van a salir los avisos de cargando o si hay algun error -->
+    <div id="mensaje-estado" class="mensaje-estado"></div>
+
+    <!-- Esta seccion empieza vacia y JS la llena con las tarjetas -->
+    <section id="caja-noticias" class="grid-noticias"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
